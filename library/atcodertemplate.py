@@ -565,3 +565,8 @@ def to_xy(x, y):
 
 def to_x_y(pos):
     return pos // W, pos % W
+
+
+def rot_2d(mat_2d):  # 90度回転
+    mat_2d = [list(x) for x in zip(*mat_2d)][::-1]  # 転置→逆順
+    return mat_2d
